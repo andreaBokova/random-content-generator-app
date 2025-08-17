@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../img/bcg_img.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+  font-family: "Libertinus Serif", serif;
+  text-align: center;
+}
+
+.fact__container {
+  max-width: 50vw;
+  width: 800px;
+  max-height: 50vh;
+  height: 400px;
+  padding: 3rem;
+  border: none;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  background-color: rgba(24, 24, 24, 0.599);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.fact__container button {
+  min-width: 50%;
+  font-size: 1rem;
+  padding: 0.5rem;
+  border: none;
+  color: rgb(254, 251, 251);
+  border: 4px double rgba(255, 255, 255, 0.98);
+  background-color: transparent;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 0.7cap;
+  transition: 0.3s all ease;
+}
+.fact__container button:hover {
+  color: rgb(118, 233, 35);
+
+  border-style: dashed;
+}
+
+.fact__container h1 {
+  font-size: ľrem;
+}
+
+.fact__container p {
+  font-size: 1.5rem;
+}
